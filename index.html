@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Riddhi! 🎂</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sparkle-layer" id="sparkleLayer"></div>
+
+    <audio id="bg-music" src="assets/abc.mp3" loop></audio>
+
+    <button class="music-toggle" id="musicToggle" onclick="toggleMusic()">
+        <span class="music-icon" id="musicIcon">🎵</span>
+    </button>
+
+    <div class="balloon-container" id="balloonContainer"></div>
+
+    <div class="light-string" id="lightString">
+        <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+        <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+        <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+        <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+        <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+    </div>
+
+    <main class="card-container" id="cardContainer">
+
+        <section class="step active" id="step-1">
+            <div class="step-icon">🎀</div>
+            <h1 class="glow-text">Happy Birthday</h1>
+            <h2 class="name-text">Riddhi</h2>
+            <p class="subtext">A little something created just for you ✨</p>
+            <button class="btn pulse-btn" onclick="openCurtainsAndStart()">
+                <span>Open Your Gift</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+        </section>
+
+        <section class="step" id="step-2">
+            <div class="step-icon">🎂</div>
+            <h2 class="section-title">It's Your Special Day!</h2>
+            <p class="subtext">The world is a better place because you're in it 💖</p>
+            <button class="btn" onclick="nextStep(3)">
+                <span>Continue</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+        </section>
+
+        <section class="step" id="step-3">
+            <div class="step-icon">🎁</div>
+            <h2 class="section-title">Have a look at this, Madam ji</h2>
+            <p class="subtext">Something special is waiting...</p>
+            <button class="btn" onclick="nextStep(4)">
+                <span>Ready for your surprise?</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+        </section>
+
+        <section class="step" id="step-4">
+            <div class="step-icon">💡</div>
+            <h2 class="section-title">The Stage is Set...</h2>
+            <p class="subtext">Let's light it up ✨</p>
+            <button class="btn" onclick="turnOnLights()">
+                <span>Turn on the Lights</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+        </section>
+
+        <section class="step" id="step-5">
+            <div class="step-icon">🎈</div>
+            <h2 class="section-title">Let the colors fly!</h2>
+            <p class="subtext">Time to celebrate 🎉</p>
+            <button class="btn" onclick="triggerBalloons()">
+                <span>FLY BALLOONS 🎈</span>
+            </button>
+        </section>
+
+        <section class="step" id="step-6">
+            <h2 class="glow-text memories-title">Our Beautiful Memories ✨</h2>
+            <div class="memory-grid">
+                <div class="memory-card">
+                    <img src="assets/pic1.jpeg" alt="Memory 1">
+                    <div class="card-msg">You make my world beautiful ❤️</div>
+                </div>
+                <div class="memory-card">
+                    <img src="assets/pic2.jpeg" alt="Memory 2">
+                    <div class="card-msg">My favorite smile 😊</div>
+                </div>
+                <div class="memory-card">
+                    <img src="assets/pic3.jpeg" alt="Memory 3">
+                    <div class="card-msg">Every second with you is a gift 🎁</div>
+                </div>
+                <div class="memory-card">
+                    <img src="assets/pic4.jpeg" alt="Memory 4">
+                    <div class="card-msg">Our memories are forever ♾️</div>
+                </div>
+                <div class="memory-card">
+                    <img src="assets/pic5.jpeg" alt="Memory 5">
+                    <div class="card-msg">Always &amp; Forever ✨</div>
+                </div>
+                <div class="memory-card">
+                    <img src="assets/pic6.jpeg" alt="Memory 6">
+                    <div class="card-msg">To many more adventures 🥂</div>
+                </div>
+            </div>
+            <p class="final-wish">Happy Birthday, Riddhi! You deserve the world 🌍💕</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
